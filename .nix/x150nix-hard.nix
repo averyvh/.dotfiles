@@ -19,7 +19,6 @@
   boot.initrd.luks.devices = {
     enc = {
       device = "/dev/disk/by-uuid/4fcdd65f-cf97-4f2a-b45e-822f92702e94";
-      preLVM = true;
       allowDiscards = true;
     };
   };
@@ -76,10 +75,10 @@
   # with explicit per-interface declarations with `networking.interfaces.<interface>.useDHCP`.
   #  networking.useDHCP = lib.mkDefault true;
    networking = {
-     defaultGateway = "192.168.1.1";
-     nameservers = [ "192.168.1.4" ];
+     defaultGateway = "10.1.0.1";
+     nameservers = [ "10.1.0.4" ];
      interfaces.enp16s0.ipv4.addresses = [{
-       address = "192.168.1.10";
+       address = "10.1.0.10";
        prefixLength = 24;
        }];
     };

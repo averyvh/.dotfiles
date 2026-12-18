@@ -15,6 +15,7 @@
 		btop
 		calibre
 		cifs-utils
+		cliamp
 		clisp
 		ddrescue
 		dig
@@ -27,22 +28,25 @@
 		gcc
 		gimp
 		git
+		go-mtpfs
 		hdparm
 		heroic
 		hyprshot
 		imagemagick
-		jmtpfs
 		john
+		jq
 		keepassxc
 		kitty
 		libreoffice
 		lm_sensors
 		localsend
+		lua
 		lutris
 		mangohud
 		mate.caja-with-extensions
 		mc
 		most
+		motion
 		mpv
 		ncmpcpp
 		neovim

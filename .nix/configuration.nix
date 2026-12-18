@@ -44,6 +44,8 @@
     XDG_RUNTIME_DIR = "/run/user/1000";
   };
 
+  networking.firewall.allowedUDPPorts = [ 53317 21841 ];
+  networking.firewall.allowedTCPPorts = [ 8081 ];
   networking.wg-quick.interfaces.wg0.configFile = "/etc/wireguard/wg0.conf";
 
   programs.firefox.enable = true;
